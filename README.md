@@ -93,7 +93,7 @@ ftp 172.18.189.238
 ```
 Acesso validado com sucesso.
 
-![Criação das wordlists e força bruta em FTP com Medusa](images/01-ftp-bruteforce.png)
+![Criação das wordlists e força bruta em FTP com Medusa](01-ftp-bruteforce.png)
 
 ---
 
@@ -113,7 +113,7 @@ Na execução acima, o **Medusa v2.3** exibiu os avisos `WARNING: Invalid method
 - **Causa:** parâmetros de formulário web no Medusa exigem o módulo/sintaxe compatível com a versão instalada (verificável via `medusa -M http -q` ou `medusa -M web-form -q`), além da atenção a nomes/caixa dos parâmetros e à diferença entre `-t` (threads) e `-T` (hosts).
 - **Lição aprendida:** sempre verificar avisos (`WARNING`) no terminal e validar manualmente qualquer credencial retornada antes de concluir que o acesso é válido.
 
-![Avisos de método inválido e falsos positivos no módulo HTTP do Medusa](images/02-http-dvwa-warnings.png)
+![Avisos de método inválido e falsos positivos no módulo HTTP do Medusa](02-http-dvwa-warnings.png)
 
 ---
 
@@ -133,9 +133,9 @@ enum4linux -a 172.18.189.238 | tee enum4_output.txt
 
 Durante os testes de preparação com o Medusa, uma chamada sem os argumentos obrigatórios completos (`medusa -h 172.18.189`) exibiu o alerta `ALERT: User logon information must be supplied.` e a referência de opções da ferramenta.
 
-![Criação de wordlists SMB e menu de opções do Medusa](images/03-smb-wordlists-medusa-help.png)
+![Criação de wordlists SMB e menu de opções do Medusa](03-smb-wordlists-medusa-help.png)
 
-![Endereçamento do Metasploitable 2 e enumeração de usuários e RIDs com enum4linux](images/04-metasploitable-ip-e-enum4linux.png)
+![Endereçamento do Metasploitable 2 e enumeração de usuários e RIDs com enum4linux](04-metasploitable-ip-e-enum4linux.png)
 
 ---
 
